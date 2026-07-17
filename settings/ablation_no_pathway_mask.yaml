@@ -1,0 +1,8 @@
+base: main.yaml
+model:
+  pathway_mask: dense
+experiment:
+  endpoint: pathway_recall
+  reported_mean: 0.693
+  reported_standard_deviation: 0.048
+

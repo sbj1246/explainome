@@ -1,0 +1,14 @@
+TCGA PanCanAtlas | PanCan 2018 and GDC harmonized releases | NIH GDS; summary matrices open, raw sequence controlled | https://gdc.cancer.gov/about-data/publications/pancanatlas
+CPTAC LUAD and LUSC | Phase II LUAD and Phase III LSCC | CPTAC Data Use Agreement | https://proteomic.datacommons.cancer.gov/
+MSK-IMPACT NSCLC | 2017 study with current portal updates | cBioPortal terms | https://www.cbioportal.org/study/summary?id=msk_impact_2017
+MET500 | phs000673.v4.p1 | dbGaP controlled raw data; open summaries | https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000673.v4.p1
+MetMap | 2020 release | Broad Institute data terms | https://depmap.org/portal/metmap/
+TCGA SpliceSeq | TCGA precomputed PSI | public academic resource | https://bioinformatics.mdanderson.org/TCGASpliceSeq/
+recount3 | Bioconductor release | Artistic-2.0 software; source dataset terms apply | https://rna.recount.bio/
+GTEx | v9 | summary open; raw data dbGaP controlled | https://gtexportal.org/home/
+DepMap | 24Q4 | DepMap terms | https://depmap.org/portal/download/all/
+ENCODE | Phase III eCLIP | unrestricted data use with attribution | https://www.encodeproject.org/
+SplicingLore | 2024 snapshot | resource terms | https://splicinglore.ens-lyon.fr/
+Reactome | 2024 | Creative Commons Attribution 4.0 | https://reactome.org/download-data
+Human-GEM | 1.19 | GNU GPL v3 | https://github.com/SysBioChalmers/Human-GEM/releases/tag/v1.19.0
+

@@ -1,0 +1,9 @@
+base: main.yaml
+data:
+  source: tcga_luad
+  targets: [cptac_luad_lusc, msk_impact_nsclc, met500_lung]
+loss:
+  mmd: 0.02
+experiment:
+  metrics: [c_index, auroc, cohen_kappa]
+

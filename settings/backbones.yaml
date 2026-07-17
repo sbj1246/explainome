@@ -1,0 +1,21 @@
+geneformer:
+  batch_size: 32
+  width: 512
+  layers: 12
+  learning_rate: 0.00001
+scgpt:
+  batch_size: 32
+  width: 512
+  parameters: 51000000
+  learning_rate: 0.00001
+scfoundation:
+  batch_size: 24
+  width: 768
+  parameters: 100000000
+  learning_rate: 0.00001
+cellfm:
+  batch_size: 16
+  width: 800
+  parameters: 800000000
+  learning_rate: 0.00001
+

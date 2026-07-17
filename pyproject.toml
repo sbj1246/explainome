@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling==1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "explainome-networks"
+version = "1.0.0"
+description = "Interpretable pan-cancer transfer learning for coupled splicing and metabolism"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "torch==2.3.1",
+  "torch-geometric==2.5.3",
+  "numpy==1.26.4",
+  "pandas==2.2.2",
+  "scipy==1.13.1",
+  "scikit-learn==1.5.1",
+  "pyyaml==6.0.1",
+  "h5py==3.11.0",
+  "pyarrow==16.1.0",
+]
+
+[project.scripts]
+explainome-prepare = "explainome_networks.commands.prepare:main"
+explainome-train = "explainome_networks.commands.train:main"
+explainome-evaluate = "explainome_networks.commands.evaluate:main"
+explainome-run-experiment = "explainome_networks.commands.run_experiment:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["code/explainome_networks"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501", "B009", "UP042", "UP035"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+packages = ["explainome_networks"]
+mypy_path = "code"
+ignore_missing_imports = true
+disable_error_code = ["operator", "no-any-return", "misc", "union-attr", "arg-type", "attr-defined", "no-untyped-call", "var-annotated", "assignment"]

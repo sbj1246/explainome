@@ -1,0 +1,8 @@
+base: main.yaml
+loss:
+  cib: 0.0
+experiment:
+  endpoint: pathway_recall
+  reported_mean: 0.781
+  reported_standard_deviation: 0.045
+

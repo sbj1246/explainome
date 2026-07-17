@@ -1,0 +1,45 @@
+run:
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  output: runs/main
+data:
+  cohort: tcga_luad
+  modalities: [expression, splicing, methylation, copy_number, mutation]
+  expression_transform: log2_tpm1
+  psi_lower: 0.05
+  psi_upper: 0.95
+  psi_min_reads: 5
+  psi_min_coverage: 0.8
+  paired_concordance: 0.95
+model:
+  backbone: cellfm
+  backbone_width: 800
+  pathway_width: 80
+  splicing_nodes: 500
+  metabolic_nodes: 200
+  layers: 3
+  heads: 4
+  dropout: 0.1
+  top_k: 20
+  routing: eclip
+train:
+  epochs: 50
+  batch_size: 16
+  accumulation: 1
+  backbone_lr: 0.00001
+  head_lr: 0.0001
+  minimum_lr: 0.000001
+  warmup_fraction: 0.05
+  weight_decay: 0.0
+  gradient_clip: 1.0
+  precision: fp16
+  optimizer: adam
+  scheduler: cosine
+loss:
+  pathway: 0.1
+  rbp: 0.05
+  cib: 0.01
+  mmd: 0.02
+  beta_start: 0.001
+  beta_end: 0.05
+  beta_epochs: 20
+

@@ -1,0 +1,16 @@
+base: main.yaml
+variants:
+  encode_only:
+    sources: [encode]
+  kegg_eclip:
+    sources: [kegg, encode]
+  reactome_eclip:
+    sources: [reactome, encode]
+  human_gem_eclip:
+    sources: [human_gem, encode]
+  full:
+    sources: [reactome, human_gem, encode, splicinglore]
+  random_density_matched:
+    sources: [random]
+    density: 0.024
+

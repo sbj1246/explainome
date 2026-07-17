@@ -1,0 +1,10 @@
+base: main.yaml
+variants:
+  mutation: [mutation]
+  copy_number: [copy_number]
+  methylation: [methylation]
+  expression: [expression]
+  splicing: [splicing]
+  expression_splicing: [expression, splicing]
+  complete: [expression, splicing, methylation, copy_number, mutation]
+

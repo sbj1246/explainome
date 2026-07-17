@@ -1,0 +1,8 @@
+base: main.yaml
+model:
+  cross_edges: false
+experiment:
+  endpoint: pathway_recall
+  reported_mean: 0.710
+  reported_standard_deviation: 0.043
+
